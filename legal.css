@@ -1,0 +1,69 @@
+/* The privacy policy and terms: plain pages in the app's paper-and-ink look.
+   Kept separate from the app's stylesheet so the pages load on their own. */
+:root {
+  --paper: #e4e4e4;
+  --ink: #1c1c1c; /* 14:1 on paper */
+  --ink-muted: #4f4f4f; /* 6.9:1 on paper */
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.55 "IBM Plex Sans", system-ui, sans-serif;
+}
+
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+
+a {
+  color: var(--ink);
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+}
+
+h1 {
+  margin: 8px 0 4px;
+  padding-bottom: 6px;
+  border-bottom: 3px double var(--ink);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+h2 {
+  margin: 24px 0 4px;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.updated {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.875rem;
+}
+
+/* Details the owner must fill in before the app is published. */
+.todo {
+  background: #fff3b0;
+  color: var(--ink);
+  padding: 0 4px;
+}
+
+/* Licence texts: kept as written, wrapped to the page. */
+pre {
+  margin: 8px 0 0;
+  padding: 12px;
+  border: 1px solid var(--ink-muted);
+  font-size: 0.75rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
