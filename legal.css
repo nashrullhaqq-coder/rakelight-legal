@@ -67,3 +67,42 @@ pre {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* The join page: two numbered steps, each a large ink button with one line under it. */
+.lead {
+  margin: 12px 0 20px;
+}
+
+.join-icon {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 8px 0 12px;
+  border-radius: 22px;
+}
+
+.step {
+  margin: 0 0 20px;
+}
+
+.step a.button {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 16px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 500;
+  font-size: 1.0625rem;
+  text-decoration: none;
+}
+
+.step a.button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.step p {
+  margin: 6px 0 0;
+  color: var(--ink-muted);
+}
